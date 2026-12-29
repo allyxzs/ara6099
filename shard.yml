@@ -1,0 +1,10 @@
+name: ara6099
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Atlas — Trilingual catalog of the 60xx Neighborhood, City & Urban Life family agents (ara6001–ara6098), with search and theme/role filters (ARA 6099, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6099:
+    main: src/main.cr
