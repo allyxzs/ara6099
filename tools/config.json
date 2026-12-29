@@ -1,0 +1,33 @@
+{
+ "n": 6099,
+ "name": "Urban Atlas",
+ "function": "Trilingual catalog of the 60xx Neighborhood, City & Urban Life family agents (ara6001–ara6098), with search and theme/role filters",
+ "palette": "#38bdf8",
+ "layout": "atlas",
+ "port": 60990,
+ "defaults": [
+  98.0,
+  98.0,
+  1.0,
+  1.0
+ ],
+ "result": [
+  0.0,
+  0.0,
+  98.0,
+  100.0
+ ],
+ "inputs": [
+  "Agents in the 60xx family",
+  "Agents catalogued",
+  "New agents per week",
+  "Weeks"
+ ],
+ "outputs": [
+  "Still to catalogue",
+  "Needed per week",
+  "Projected catalogued",
+  "Catalogue coverage (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 104 V40 h28 v64 M44 104 V20 h32 v84 M76 104 V52 h28 v52\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M24 56 h8 M24 72 h8 M56 36 h8 M56 52 h8 M56 68 h8 M86 68 h8 M86 84 h8\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"24\" r=\"9\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"5\"/><circle cx=\"92\" cy=\"24\" r=\"3\" fill=\"#38bdf8\"/></svg>"
+}
